@@ -2,8 +2,6 @@
 
 ## 🔥 今日 Trending 榜 (GitHub Trending · java · daily)
 
-> 抓取失败: 缺少 beautifulsoup4/lxml 依赖
-
 ## 🚀 近30天新秀增速榜 (按 stars/day 降序)
 
 | # | 仓库 | 增速(⭐/天) | 总⭐ | 创建日期 | 简介 |
