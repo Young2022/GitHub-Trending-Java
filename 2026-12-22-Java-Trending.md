@@ -5,21 +5,21 @@
 | # | 仓库 | 今日新增⭐ | 总⭐ | 简介 |
 |---|------|------|------|------|
 | 1 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | +50 | 30748 | PDF Parser for AI-ready data. Open-source. |
-| 2 | [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | +14 | 7291 | A fast, ad-free home screen for Google TV, LG webOS and Sams |
+| 2 | [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | +14 | 7290 | A fast, ad-free home screen for Google TV, LG webOS and Sams |
 | 3 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | +20 | 30765 | Telegram for Android source |
-| 4 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | +37 | 37443 | Browse media content with your own rules on Android TV |
-| 5 | [yashoncode/meetube](https://github.com/yashoncode/meetube) | +30 | 752 | MeeTube: a modern YouTube and YouTube Music client in one ap |
+| 4 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | +37 | 37445 | Browse media content with your own rules on Android TV |
+| 5 | [yashoncode/meetube](https://github.com/yashoncode/meetube) | +30 | 753 | MeeTube: a modern YouTube and YouTube Music client in one ap |
 | 6 | [eddyizm/tempus](https://github.com/eddyizm/tempus) | +2 | 1500 | An open source and lightweight music client for Subsonic, de |
 | 7 | [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) | +52 | 1129 | Dual pane Android file manager with focus on APKs |
-| 8 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | +42 | 52777 | Free universal database tool and SQL client |
-| 9 | [comet-ml/opik](https://github.com/comet-ml/opik) | +3 | 23691 | Debug, evaluate, and monitor your LLM applications, RAG syst |
+| 8 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | +42 | 52779 | Free universal database tool and SQL client |
+| 9 | [comet-ml/opik](https://github.com/comet-ml/opik) | +3 | 23692 | Debug, evaluate, and monitor your LLM applications, RAG syst |
 | 10 | [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | +7 | 24307 | This repository consists of the code samples, assignments, a |
-| 11 | [dromara/fast-request](https://github.com/dromara/fast-request) | +18 | 586 | IntelliJ IDEA plugin Fast Request |
+| 11 | [dromara/fast-request](https://github.com/dromara/fast-request) | +18 | 588 | IntelliJ IDEA plugin Fast Request |
 | 12 | [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) | +0 | 1149 | A Minecraft: Java Edition launcher, based on PojavLauncher |
 | 13 | [termux/termux-x11](https://github.com/termux/termux-x11) | +5 | 5398 | Termux X-server add-on. |
 | 14 | [RikkaApps/Sui](https://github.com/RikkaApps/Sui) | +4 | 4510 | Modern super user interface implementation on Android. |
 | 15 | [microsoft/typespec](https://github.com/microsoft/typespec) | +1 | 5987 |  |
-| 16 | [termux/termux-app](https://github.com/termux/termux-app) | +88 | 67614 | Termux - a terminal emulator application for Android OS exte |
+| 16 | [termux/termux-app](https://github.com/termux/termux-app) | +88 | 67613 | Termux - a terminal emulator application for Android OS exte |
 | 17 | [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) | +18 | 3496 | TLC is a model checker for specifications written in TLA+. T |
 | 18 | [yash-srivastava/Overdrive-release](https://github.com/yash-srivastava/Overdrive-release) | +3 | 521 | Advanced Sentry Mode for BYD Vehicles |
 
@@ -27,16 +27,16 @@
 
 | # | 仓库 | 增速(⭐/天) | 总⭐ | 创建日期 | 简介 |
 |---|------|------|------|------|------|
-| 1 | [shellus/phonelink](https://github.com/shellus/phonelink) | 187.0 | 561 | 2026-12-18 | 用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and |
-| 2 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | 170.8 | 854 | 2026-12-16 | Enterprise Identity, RBAC & Gateway Governance for Humans an |
-| 3 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 68.0 | 816 | 2026-12-10 | Give your AI agent a real phone. Turn a spare Android into a |
-| 4 | [EVWD1337/NinebotDebug](https://github.com/EVWD1337/NinebotDebug) | 48.76 | 1219 | 2026-11-26 | 面向九号电动仪表调试的 Android BLE 工具 |
+| 1 | [shellus/phonelink](https://github.com/shellus/phonelink) | 193.33 | 580 | 2026-12-18 | 用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and |
+| 2 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | 171.2 | 856 | 2026-12-16 | Enterprise Identity, RBAC & Gateway Governance for Humans an |
+| 3 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 68.5 | 822 | 2026-12-10 | Give your AI agent a real phone. Turn a spare Android into a |
+| 4 | [EVWD1337/NinebotDebug](https://github.com/EVWD1337/NinebotDebug) | 48.84 | 1221 | 2026-11-26 | 面向九号电动仪表调试的 Android BLE 工具 |
 | 5 | [iamsamir0172-create/jenny-mod-official-hub](https://github.com/iamsamir0172-create/jenny-mod-official-hub) | 36.0 | 108 | 2026-12-18 | The official hub for the Jenny Mod (Fapcraft). Clean files,  |
 | 6 | [ken-0819/SIM-Air](https://github.com/ken-0819/SIM-Air) | 24.0 | 264 | 2026-12-10 | SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku  |
 | 7 | [htsecurity/movil-abuelos](https://github.com/htsecurity/movil-abuelos) | 15.93 | 223 | 2026-12-07 | AbueloOS turns an Android phone into a photo dialer with rem |
 | 8 | [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi) | 13.76 | 289 | 2026-11-30 | 择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/ |
-| 9 | [wkbin/IpaBox](https://github.com/wkbin/IpaBox) | 13.2 | 132 | 2026-12-11 | Run decrypted iOS (.ipa) apps natively on Android with Vulka |
-| 10 | [ThinkOffApp/tensorfold-android](https://github.com/ThinkOffApp/tensorfold-android) | 12.92 | 168 | 2026-12-08 | Offline voice and text chat on Android: Qwen4-35B-A3B runs f |
+| 9 | [ThinkOffApp/tensorfold-android](https://github.com/ThinkOffApp/tensorfold-android) | 12.92 | 168 | 2026-12-08 | Offline voice and text chat on Android: Qwen4-35B-A3B runs f |
+| 10 | [wkbin/IpaBox](https://github.com/wkbin/IpaBox) | 12.0 | 132 | 2026-12-11 | Run decrypted iOS (.ipa) apps natively on Android with Vulka |
 | 11 | [ryslavy/matcher](https://github.com/ryslavy/matcher) | 10.5 | 273 | 2026-11-25 | Liquid Glass Android TV / Google TV launcher, 9 localized mo |
 | 12 | [iniwex5/VoWiFiX](https://github.com/iniwex5/VoWiFiX) | 6.93 | 194 | 2026-11-23 | 原生基带 VoWiFi 与跨国漫游全栈增强方案（高通骁龙 / KernelSU / APatch / Magisk /  |
 | 13 | [iatethelogs/Galaxy-S25-Ultra-LiDAR](https://github.com/iatethelogs/Galaxy-S25-Ultra-LiDAR) | 6.5 | 104 | 2026-12-05 | Использование встроенного дальномера (помощника автофокуса)  |
