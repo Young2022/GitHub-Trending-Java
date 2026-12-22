@@ -8,9 +8,9 @@
 
 | # | 仓库 | 增速(⭐/天) | 总⭐ | 创建日期 | 简介 |
 |---|------|------|------|------|------|
-| 1 | [shellus/phonelink](https://github.com/shellus/phonelink) | 169.67 | 509 | 2026-12-18 | 用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and |
+| 1 | [shellus/phonelink](https://github.com/shellus/phonelink) | 170.67 | 512 | 2026-12-18 | 用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and |
 | 2 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | 168.0 | 840 | 2026-12-16 | Enterprise Identity, RBAC & Gateway Governance for Humans an |
-| 3 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 65.25 | 783 | 2026-12-10 | Give your AI agent a real phone. Turn a spare Android into a |
+| 3 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 65.33 | 784 | 2026-12-10 | Give your AI agent a real phone. Turn a spare Android into a |
 | 4 | [EVWD1337/NinebotDebug](https://github.com/EVWD1337/NinebotDebug) | 48.56 | 1214 | 2026-11-26 | 面向九号电动仪表调试的 Android BLE 工具 |
 | 5 | [iamsamir0172-create/jenny-mod-official-hub](https://github.com/iamsamir0172-create/jenny-mod-official-hub) | 36.0 | 108 | 2026-12-18 | The official hub for the Jenny Mod (Fapcraft). Clean files,  |
 | 6 | [ken-0819/SIM-Air](https://github.com/ken-0819/SIM-Air) | 23.82 | 262 | 2026-12-10 | SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku  |
